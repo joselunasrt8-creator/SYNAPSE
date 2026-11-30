@@ -163,6 +163,27 @@ Compiler stages exchange immutable typed artifacts. Serialization owns dictionar
 
 ---
 
+## Evidence, Validation, and Current Limits
+
+SYNAPSE has an implemented deterministic pipeline for declared topology: parsing, validation, canonical normalization, registered Dependency Algebra analysis, and emission of structural evidence artifacts. Its schemas, fixtures, contracts, CLI, and regression suite make the implemented behavior inspectable and reproducible within the repository's declared scope.
+
+Deterministic replay and passing tests establish implementation behavior for the tested inputs and contracts. They do **not** by themselves establish that Dependency Algebra is a scientifically complete account of dependency, that every classification is semantically correct in independently authored systems, or that the results improve external engineering decisions.
+
+The repository's own traceability checks distinguish static source correspondence from executable symbol validation; neither establishes runtime or external conformance. Test-file presence, test selection, test execution, and support for a scientific claim are separate evidentiary steps.
+
+### Not yet established
+
+- Independent semantic correctness across representative, independently authored software systems.
+- Generalization beyond the current Dependency Algebra semantics and declared topology model.
+- Measurable influence on engineering decisions or operational outcomes.
+- Universal applicability of the emitted VALID, DEGRADED, and NULL structural classifications.
+
+### Next validation boundary
+
+An independent semantic-correctness benchmark should freeze expected results before running SYNAPSE, cover positive, negative, boundary, and adversarial cases, and assess the analysis independently of its implementation. The benchmark must distinguish determinism from correctness. Until such evidence exists, claims remain bounded to the implemented contracts, fixtures, and tests.
+
+SYNAPSE ends at structural evidence. Its classifications do not grant authority, permission, or execution eligibility.
+
 ## SYNAPSE CLI
 
 The stable command shape is:
